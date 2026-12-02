@@ -172,7 +172,7 @@ def cmd_run(args):
                 pos += 1
             if p["id"] in done_items:
                 continue
-            gwx = Gateway(args.gateway, args.run, f"{args.system}:{persona}:natural-{args.split}")
+            gwx = Gateway(args.gateway, args.run, f"{args.system}:{persona}:natural-{args.split}", evaluator=True)
             run_item(system, gwp, len(turns), p, outdir, make_answer_fn(gwx), args.system)
             log(persona, "probe", p["id"], "cutoff", p["cutoff_turn"])
 
@@ -357,7 +357,7 @@ def cmd_confirm(args):
     bysid = {}
     for r in sorted(turns, key=lambda r: (r["id"], r["k"])):
         bysid.setdefault(r["id"], []).append(r)
-    gw = Gateway(args.gateway, args.run, f"{args.system}:judge:natural-{args.split}")
+    gw = Gateway(args.gateway, args.run, f"{args.system}:judge:natural-{args.split}", evaluator=True)
 
     def one(r):
         j = r["judge"]
@@ -391,7 +391,7 @@ def cmd_judge(args):
     bysid = {}
     for r in sorted(turns, key=lambda r: (r["id"], r["k"])):
         bysid.setdefault(r["id"], []).append(r)
-    gw = Gateway(args.gateway, args.run, f"{args.system}:judge:natural-{args.split}")
+    gw = Gateway(args.gateway, args.run, f"{args.system}:judge:natural-{args.split}", evaluator=True)
 
     def one(item_id):
         p, k = byid[item_id], key[item_id]
