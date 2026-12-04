@@ -73,7 +73,11 @@
 | 职业 | 38/51 · **74.5%** | 46/51 · 90.2% |
 | 偏好 | 51/66 · **77.3%** | 58/66 · 87.9% |
 
-全 27 项见 `summary.json` 的 `groups.content_tags`；成绩卡：https://github.com/GuyeQiuchen/dsh-jiyiti-memory/blob/main/docs/images/ornn8-714-scorecard.png
+全 27 项见 `summary.json` 的 `groups.content_tags`。
+
+![714 题成绩卡](scorecard.png)
+
+（矢量版与说明：https://github.com/GuyeQiuchen/dsh-jiyiti-memory/blob/main/docs/benchmark-ornn8-714.md）
 
 ## 运行情况
 
